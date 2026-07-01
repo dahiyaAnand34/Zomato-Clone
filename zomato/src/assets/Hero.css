@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0%;
+}
+.main-hero{
+    height: 610px;
+    width: 100%;
+    position: absolute;
+    background-color: black;
+    box-shadow: 0px 0px 50px 0px black;
+}
+#video{
+    height: 610px;
+    width: auto;
+    margin-left: 150px;
+    object-fit: cover;
+    position:absolute;
+    z-index: 0;
+}
+.info{
+    position:absolute;
+    height: auto;
+    width: 100%;
+    margin-top: 200px;
+    top: 0%;
+    z-index: 100;
+    text-align: center;
+    box-shadow: 0px 0px 50px 0px black;
+}
+#zom{
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: whitesmoke;
+}
+#zom-info{
+    font-size: 45px;
+    color: whitesmoke;
+}
+.Applink{
+    height: 200px;
+    width: 500px;
+    position: absolute;
+    top: 400px;
+    margin-left: 450px;
+    z-index: 101;
+    box-shadow: 0px 0px 4px 0px;
+}
+#playstor{
+ height: 50px;
+ width: 200px;
+ border-radius: 5px;   
+ background-image: url('/public/playStor.webp');
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+ margin-left: 50px;
+ margin-top: 50px;
+ margin-right: 30px;
+}
+#Appstor{
+ height: 50px;
+ width: 200px;
+ border-radius: 5px;   
+ background-image: url('/public/AppStor.webp');
+ background-position: center;
+ background-repeat: no-repeat;
+ background-size: cover;
+}
+#p-info{
+    font-size: 15px;
+    font-family:serif;
+    text-align: center;
+    color: whitesmoke;
+}

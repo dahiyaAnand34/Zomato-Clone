@@ -1,0 +1,132 @@
+*{
+    margin: 0%;
+    padding:0%;
+}
+.Center-up{
+    height: 630px;
+    width: 100%;
+    position: absolute;
+    margin-top: 615px;
+    background-color: rgb(223, 201, 142);
+}
+.box-info{
+   height: 320px;
+   width: 550px;
+   margin-left: 410px;
+   margin-top: 100px;
+   text-align: center;
+   background-color: rgb(223, 201, 142);
+}
+.box-info h1{
+    font-size: 50px;
+    color: rgba(255, 0, 0, 0.8);
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.box-info p{
+    font-size: 18px;
+    color: rgb(3, 3, 3,0.8);
+}
+#slid1{
+    height: 300px;
+    position: absolute;
+    top: 30%;
+    left: 100px;
+    width: 300px;
+    animation: slid1;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    animation-timing-function: ease-in-out;
+}
+#slid2{
+    height: 300px;
+    position: absolute;
+    top: 0%;
+    right: 100px;
+    width: 300px;
+     animation: slid2;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    animation-timing-function: ease-in-out;
+}
+#slid3{
+    height: 300px;
+    position: absolute;
+    top: 45%;
+    right: 100px;
+    width: 300px;
+      animation: slid2;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    animation-timing-function: ease-in-out;
+}
+.slid-img{
+    filter: drop-shadow(0 10px 20px rgb(24, 22, 22, 0.6));
+    transition-property: hight;
+    transition-duration: 2s;
+    transition-delay: 100ms;
+    transition-timing-function: ease-out;
+}
+.slid-img:hover{
+    transform: scale(1.4);
+}
+.main-logo{
+    height: 100px;
+    width: 450px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 480px;
+    display: flex;
+    text-align: center;
+    border-radius: 10px 5px 2px 10px;
+}
+.main1{
+    background-color: rgb(255, 255, 255);
+    margin-left:10px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0px 0px 2px 0px;
+    transition-property:hight;
+    transition-duration: 2s;
+    transition-timing-function: ease-out;
+    transition-delay: 100ms;
+    cursor: pointer;
+}
+.main1:hover{
+    transform: scale(1.1);
+    border: solid 2px rgb(0, 0, 0);
+}
+
+.main-logo img{
+    height: 40px;
+    width: 40px;
+    margin-left: 100px;
+}
+.main-logo b p{
+    margin-left: 45px;
+}
+.main-logo b{
+    font-size: 20px;
+    color: rgb(2, 2, 255,0.7);
+    font-weight: bolder;
+}
+.main-logo p{
+    font-weight: bolder;
+    font-size: large;
+}
+@keyframes slid1{
+    from{
+        transform: translateX(-300px);
+    }
+    to{
+       transform: translateX(0px);
+    }
+}
+
+@keyframes slid2{
+    from{
+        transform: translateX(300px);
+    }
+    to{
+       transform: translateX(0px);
+    }
+}
